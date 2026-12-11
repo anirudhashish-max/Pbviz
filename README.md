@@ -1,2 +1,2 @@
 # Dynamic Timeline Columns
-Power BI custom visual with Day, Week, Month, Quarter and Year selector. Counts are additive. No company data included.
+Use a date and additive count measure. Month is default; weeks start Monday. No company data included.

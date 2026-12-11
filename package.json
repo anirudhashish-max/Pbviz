@@ -1,0 +1,13 @@
+{
+  "name": "dynamic-timeline-powerbi",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "pbiviz package"
+  },
+  "devDependencies": {
+    "powerbi-visuals-api": "5.11.0",
+    "powerbi-visuals-tools": "^6.1.0",
+    "typescript": "^5.5.4"
+  }
+}

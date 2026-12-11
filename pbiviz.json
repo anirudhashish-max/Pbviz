@@ -1,0 +1,25 @@
+{
+  "visual": {
+    "name": "dynamicTimeline",
+    "displayName": "Dynamic Timeline Columns",
+    "guid": "dynamicTimelineColumnsE93418B07FA14CFCB7DFB255C002912A",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Timeline column chart with period selector",
+    "supportUrl": "https://github.com/anirudhashish-max/Pbviz",
+    "gitHubUrl": "https://github.com/anirudhashish-max/Pbviz"
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Dynamic Timeline",
+    "email": "support@example.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": []
+}
