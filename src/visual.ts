@@ -5,7 +5,7 @@ import VisualUpdateOptions = powerbi.extensibility.visual.VisualUpdateOptions;
 const periods=["Day","Week","Month","Quarter","Year"];
 export class Visual implements IVisual {
  private root:HTMLElement; private period="Month"; private rows:{d:Date,v:number}[]=[]; private w=600; private h=350;
- constructor(options:VisualConstructorOptions){this.root=options.element;this.root.classList.add("timeline");}
+ constructor(options?:VisualConstructorOptions){if(!options)throw new Error('Missing visual options');this.root=options.element;this.root.classList.add("timeline");}
  public update(options:VisualUpdateOptions):void {
  this.w=options.viewport.width; this.h=options.viewport.height;
  const c=options.dataViews?.[0]?.categorical; const dates=c?.categories?.[0]?.values||[]; const vals=c?.values?.[0]?.values||[];
