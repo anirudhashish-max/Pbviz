@@ -8,7 +8,7 @@
     {
       "displayName": "Count / Value",
       "name": "value",
-      "kind": "Measure"
+      "kind": "GroupingOrMeasure"
     }
   ],
   "dataViewMappings": [
@@ -16,11 +16,9 @@
       "conditions": [
         {
           "date": {
-            "min": 1,
             "max": 1
           },
           "value": {
-            "min": 1,
             "max": 1
           }
         }
